@@ -28,3 +28,26 @@
 .catalogue-assurance svg{flex:0 0 28px;color:#0969da;margin-top:.1rem}
 .catalogue-hero .catalogue-assurance p{margin:0;font-size:1rem;line-height:1.6;color:#254568}
 .catalogue-assurance strong{font-weight:700;color:#071f45}
+
+.device-request {
+  width: min(28rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  margin: auto;
+  padding: clamp(1.2rem, 4vw, 2rem);
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  background: white;
+  color: var(--ink);
+  box-shadow: 0 1rem 4rem #071f4540;
+}
+.device-request::backdrop { background: #071f4599; }
+.device-request h2 { margin: 0 0 .6rem; font-size: 1.6rem; line-height: 1.2; }
+.device-request-item { margin: 0 0 1rem; color: var(--ink); font-weight: 700; }
+.device-request form > p { margin: 0 0 1rem; }
+.device-request .field input { font: inherit; }
+.device-request .button { width: 100%; }
+.device-request-close { margin-top: .65rem; }
+.device-request-status { margin: .75rem 0 0; }
+.device-request-status:empty { margin: 0; }
+.device-request [hidden] { display: none !important; }
