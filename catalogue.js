@@ -42,8 +42,9 @@
   }
   form.hidden = false;
   form.addEventListener('submit', event => event.preventDefault());
-  form.addEventListener('input', update);
-  form.addEventListener('change', update);
+  form.addEventListener('input', event => { if (event.target === search) update(); });
+  // A search blur must not move cards between pointerdown and click.
+  form.addEventListener('change', event => { if (event.target !== search) update(); });
   form.addEventListener('reset', () => setTimeout(update, 0));
   document.querySelectorAll('.catalogue-nav a').forEach(link => {
     link.addEventListener('click', () => {
