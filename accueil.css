@@ -103,3 +103,12 @@ a.floating-card { position: static; justify-self: center; margin-top: .3rem; tex
 /* Troisième lieu de rencontre photographié. */
 @media (min-width: 851px) { .home-places { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .home-place-photo > summary > .home-photo-ble-gourmand { object-position: 50% 25%; }
+
+/* Des rendez-vous simples, avec les précisions à la demande. */
+.home-meeting-intro { margin: 0 0 1.6rem; }
+.home-deposit .home-ease > summary { color: white; font-size: clamp(1.35rem, 3.2vw, 1.85rem); line-height: 1.3; font-weight: 750; text-decoration-thickness: 1px; }
+.home-ease > summary::before { width: 1.15rem; height: 1.15rem; font-size: .85rem; }
+.home-deposit .home-visit { color: #e4eef6; margin: .35rem 0 1rem; font-size: 1.05rem; }
+.home-meeting-call { min-height: 44px; }
+.home-meeting-info { margin: .65rem 0 1.25rem; }
+.home-deposit .home-meeting-info > summary { color: #e4f6fb; font-size: 1.05rem; }

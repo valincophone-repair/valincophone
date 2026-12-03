@@ -69,6 +69,7 @@
     summary.addEventListener('pointerdown', event => { lastPointerType = event.pointerType; });
     summary.addEventListener('click', event => {
       event.preventDefault();
+      if (event.detail === 0) summary.scrollIntoView({ block: 'nearest', behavior: 'instant' });
       if (active === note && pinned) close(true);
       else open(note, true, desktop.matches && (event.detail === 0 || lastPointerType !== 'touch'));
     });
