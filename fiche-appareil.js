@@ -5,6 +5,8 @@
   const frame = dialog.querySelector('.device-details-photo');
   const views = dialog.querySelector('.device-details-views');
   const request = dialog.querySelector('.device-details-request');
+  const payment = dialog.querySelector('.device-details-payment');
+  const paymentNote = dialog.querySelector('.device-details-payment-note');
   const close = dialog.querySelector('.device-details-close');
   let selectedCard;
   let trigger;
@@ -44,7 +46,18 @@
         : selectedCard.dataset.category === 'ordinateurs'
           ? 'Photos d’illustration du fournisseur. Le clavier montré peut différer : la configuration proposée est bien AZERTY française.'
           : 'Photos d’illustration du fournisseur. L’état exact est confirmé avant la commande.';
-      request.textContent = local ? 'Ce téléphone m’intéresse' : 'Demander cet appareil';
+      const paymentLink = selectedCard.querySelector('[data-device-payment]');
+      payment.hidden = !paymentLink;
+      paymentNote.hidden = !paymentLink;
+      if (paymentLink) {
+        payment.href = paymentLink.href;
+        payment.textContent = paymentLink.textContent;
+      } else {
+        payment.removeAttribute('href');
+      }
+      request.classList.toggle('button-primary', !paymentLink);
+      request.classList.toggle('button-secondary', !!paymentLink);
+      request.textContent = paymentLink ? 'Être recontacté' : local ? 'Ce téléphone m’intéresse' : 'Demander cet appareil';
       dialog.querySelector('.device-details-call').textContent = local ? 'Appeler pour le récupérer aujourd’hui' : 'Appeler l’atelier';
       frame.classList.toggle('device-details-photo-local', local);
       views.replaceChildren();
