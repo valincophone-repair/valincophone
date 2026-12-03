@@ -74,7 +74,7 @@
       else open(note, true, desktop.matches && (event.detail === 0 || lastPointerType !== 'touch'));
     });
     summary.addEventListener('pointerenter', event => {
-      if (event.pointerType === 'mouse' && desktop.matches && (!pinned || active === note)) open(note, false, true);
+      if (!note.hasAttribute('data-open-on-click') && event.pointerType === 'mouse' && desktop.matches && (!pinned || active === note)) open(note, false, true);
     });
     summary.addEventListener('pointerleave', () => scheduleClose(note));
     panel.addEventListener('pointerenter', cancelClose);
