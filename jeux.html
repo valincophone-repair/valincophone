@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://valincophone.fr/jeux.html"><meta name="description" content="Jeux gratuits Valinco Phone : classements de téléphones par date ou poids et deux grilles de mots fléchés débutants. Sur téléphone, tablette et ordinateur.">
+<title>Testez vos connaissances · Valinco Phone</title>
+<link rel="stylesheet" href="jeux.css">
+<script defer src="jeux-data.js"></script><script defer src="jeux-core.js"></script><script defer src="jeux.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="shell brand-row"><a href="https://valincophone.fr/" aria-label="Accueil Valinco Phone"><img src="/logo-valinco-phone-transparent-20261211.png" alt="Valinco Phone" width="84" height="64"></a><span>LES DÉFIS DE L’ATELIER</span><a class="home-link" href="https://valincophone.fr/">Le site de l’atelier</a></div></header>
+<main class="shell">
+<section id="hub"><div class="intro"><span class="eyebrow">UNE PETITE PAUSE, UN GRAND DÉFI</span><h1>Testez vos<br>connaissances.</h1><p>Dates de sortie, poids et mots fléchés :<br>jouez avec vos connaissances du numérique.</p></div><h2 class="section-title">Les défis téléphones</h2><div id="game-menu" class="game-menu"></div><h2 class="section-title">Les mots fléchés</h2><div class="game-menu"><a class="game-choice" href="jeux/grille-1.html"><span class="tag">Mots fléchés · Débutant</span><strong>Les petits clics</strong><small>8 mots · Grille 7 × 8</small><span class="launch">Jouer à la grille 1</span></a><a class="game-choice" href="jeux/grille-2.html"><span class="tag">Mots fléchés · Débutant</span><strong>Les petits clics 2</strong><small>12 mots · Davantage de croisements</small><span class="launch">Jouer à la grille 2</span></a></div><p class="footnote">Sans chronomètre · Au doigt, à la souris ou au clavier</p></section>
+<section id="play" hidden aria-labelledby="game-title">
+<div class="game-top"><button id="back" class="button quiet">Tous les jeux</button><span id="progress"></span></div>
+<div class="game-heading"><span id="category" class="eyebrow"></span><h1 id="game-title"></h1><p id="instruction"></p></div>
+<div class="rule"><span id="direction"></span><span id="count"></span></div>
+<p class="help" id="move-help">Faites glisser ⠿ ou utilisez ↑ ↓. Au clavier : sélectionnez la poignée, puis utilisez les flèches.</p>
+<ol id="phone-list" class="phone-list" aria-label="Votre classement" aria-describedby="move-help"></ol>
+<div id="status" class="status" role="status" aria-live="polite" aria-atomic="true"></div>
+<div class="actions"><button id="check" class="button primary">Valider mon classement</button><button id="retry" class="button" hidden>Corriger mes erreurs</button><button id="solution" class="button" hidden>Voir le bon ordre</button><button id="next" class="button primary" hidden>Autre manche</button><button id="restart" class="button" hidden>Rejouer cette manche</button></div>
+<details id="sources" hidden><summary>Les réponses et leurs sources</summary><div id="source-list"></div></details>
+<p id="measure-note" class="footnote"></p>
+</section>
+<noscript><p>Activez JavaScript dans votre navigateur pour jouer à ces défis.</p></noscript>
+</main>
+<footer class="shell footer">Valinco Phone · Propriano <span>Le plaisir d’apprendre, téléphone en main.</span></footer>
+</body></html>
