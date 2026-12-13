@@ -1,0 +1,49 @@
+/* Keep the workshop's identity around the original, independently scrollable game. */
+html,body{height:auto;min-height:100%;font-family:Arial,Helvetica,sans-serif}
+body{background:linear-gradient(135deg,#f8fbff,#eef4ff 55%,#e6f9ff);overscroll-behavior:auto}
+.app{height:calc(100vh - 100px);height:calc(100dvh - 100px);min-height:640px;max-width:1120px;margin:16px auto 24px;padding:0 20px 12px;scroll-margin-top:100px}
+.puzzle-path{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-shrink:0;font-size:13px;color:#52647c}
+.puzzle-path a{display:inline-flex;align-items:center;min-height:44px;color:#0969da;font-weight:700;text-decoration:none}
+.puzzle-path a:hover{text-decoration:underline}
+.puzzle-header{padding:10px 0 16px}
+.puzzle-header h1{color:#071f45;letter-spacing:-.03em}
+.game{grid-template-columns:280px minmax(0,1fr);gap:24px}
+.workspace{max-width:none}
+.clue-card{background:linear-gradient(135deg,#071f45,#12477e);box-shadow:0 8px 24px #071f4514}
+.board-wrap{min-height:180px;box-shadow:0 5px 20px #174e7912;transition:border-color .3s}
+.word-nav button{min-height:44px;height:44px}
+.clue-top{min-height:44px;height:auto}
+.grid-completion{flex-shrink:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;background:#e6f6ed;border:1px solid #8bc7a3;border-radius:12px;padding:14px 16px;margin:0 0 10px;color:#125333}
+.completion-symbol{font-size:30px;line-height:1.2;color:#176c43}
+.completion-copy h2{font-size:21px;line-height:1.2;margin:0 0 5px;color:#125333}
+.completion-copy p{font-size:13px;line-height:1.4;margin:0}
+.completion-actions{grid-column:2;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px}
+.completion-actions a{color:#0752a5;font-weight:700}
+.completion-actions .filebtn{background:#0969da;color:white;border-color:#0969da;text-decoration:none}
+.puzzle-complete .board-wrap{border:2px solid #39845e}
+.puzzle-complete .grid-tip{color:#176c43}
+@keyframes grid-finished{0%,100%{box-shadow:inset 0 0 0 0 #46d48c00,0 0 0 0 #46d48c00}50%{box-shadow:inset 0 0 0 5px #46d48c88,0 0 22px 4px #46d48c66}}
+@keyframes grid-shimmer{0%,100%{filter:brightness(1)}50%{filter:brightness(1.22)}}
+.board-wrap.grid-celebrate{animation:grid-finished 1.4s ease-in-out 2}
+.grid-celebrate .board{animation:grid-shimmer 1.4s ease-in-out 2}
+.grid-celebrate .letter.word-success{animation:none}
+body.grid-only{overflow:hidden}
+.grid-only .site-header,.grid-only .main-nav,.grid-only .puzzle-path{display:none}
+.grid-only .app{height:100vh;height:100dvh;min-height:0;margin:0 auto;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+.grid-only .board-wrap{min-height:80px}
+@media(max-width:1100px){.app{height:calc(100dvh - 122px);scroll-margin-top:112px}}
+@media(max-width:700px){
+ .app{min-height:620px;margin-top:8px;padding-inline:max(8px,env(safe-area-inset-left));padding-bottom:8px}
+ .puzzle-path{font-size:12px;gap:6px}.puzzle-path span{text-align:right}
+ .puzzle-header{padding:5px 2px 10px}.puzzle-header h1{font-size:clamp(18px,5.4vw,23px)}
+ .board-wrap{min-height:80px}
+ .game{display:flex;gap:8px}.clue-card{padding:8px 10px}
+ .grid-completion{padding:10px;gap:5px 8px}.completion-copy h2{font-size:18px}.completion-actions{grid-column:1/-1}
+ .completion-actions .filebtn{font-size:13px}.completion-symbol{font-size:25px}
+}
+@media(max-height:500px) and (max-width:950px){
+ .app{min-height:430px}.game{display:grid;grid-template-columns:minmax(190px,32%) minmax(0,1fr);gap:10px}
+ .grid-only .app{min-height:0}.board-wrap{min-height:60px}
+ .grid-completion{padding:8px}.completion-copy h2{font-size:17px}.completion-copy p{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.board-wrap{transition:none}.board-wrap.grid-celebrate,.grid-celebrate .board{animation:none}}
