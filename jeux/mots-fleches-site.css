@@ -13,16 +13,16 @@ body{background:linear-gradient(135deg,#f8fbff,#eef4ff 55%,#e6f9ff);overscroll-b
 .board-wrap{min-height:180px;box-shadow:0 5px 20px #174e7912;transition:border-color .3s}
 .word-nav button{min-height:44px;height:44px}
 .clue-top{min-height:44px;height:auto}
-.grid-completion{flex-shrink:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;background:#e6f6ed;border:1px solid #8bc7a3;border-radius:12px;padding:14px 16px;margin:0 0 10px;color:#125333}
-.completion-symbol{font-size:30px;line-height:1.2;color:#176c43}
-.completion-copy h2{font-size:21px;line-height:1.2;margin:0 0 5px;color:#125333}
+.grid-completion{flex-shrink:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;background:#e7f2ff;border:1px solid #96bde8;border-radius:12px;padding:14px 16px;margin:0 0 10px;color:#12477e}
+.completion-symbol{font-size:30px;line-height:1.2;color:#256aa6}
+.completion-copy h2{font-size:21px;line-height:1.2;margin:0 0 5px;color:#12477e}
 .completion-copy p{font-size:13px;line-height:1.4;margin:0}
 .completion-actions{grid-column:2;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px}
 .completion-actions a{color:#0752a5;font-weight:700}
 .completion-actions .filebtn{background:#0969da;color:white;border-color:#0969da;text-decoration:none}
-.puzzle-complete .board-wrap{border:2px solid #39845e}
-.puzzle-complete .grid-tip{color:#176c43}
-@keyframes grid-finished{0%,100%{box-shadow:inset 0 0 0 0 #46d48c00,0 0 0 0 #46d48c00}50%{box-shadow:inset 0 0 0 5px #46d48c88,0 0 22px 4px #46d48c66}}
+.puzzle-complete .board-wrap{border:2px solid #4e8cc5}
+.puzzle-complete .grid-tip{color:#256aa6}
+@keyframes grid-finished{0%,100%{box-shadow:inset 0 0 0 0 #57a8ef00,0 0 0 0 #57a8ef00}50%{box-shadow:inset 0 0 0 5px #57a8ef88,0 0 22px 4px #57a8ef66}}
 @keyframes grid-shimmer{0%,100%{filter:brightness(1)}50%{filter:brightness(1.22)}}
 .board-wrap.grid-celebrate{animation:grid-finished 1.4s ease-in-out 2}
 .grid-celebrate .board{animation:grid-shimmer 1.4s ease-in-out 2}
@@ -47,3 +47,4 @@ body.grid-only{overflow:hidden}
  .grid-completion{padding:8px}.completion-copy h2{font-size:17px}.completion-copy p{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){.board-wrap{transition:none}.board-wrap.grid-celebrate,.grid-celebrate .board{animation:none}}
+
