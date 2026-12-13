@@ -1,0 +1,10 @@
+/* A personal display preference within the existing workshop tooltip. */
+.site-header .donor .supporter-panel{max-height:70vh;max-height:70dvh;overflow-y:auto;overscroll-behavior:contain}
+.site-header .supporter-reminder{display:block;margin-top:.8rem}
+.site-header .supporter-benefits{display:inline-flex;align-items:center;min-height:44px;margin-top:.45rem;color:#0752a5;text-decoration:underline;font-weight:700}
+.site-header .supporter-choice,.site-header .supporter-reset{display:block;width:100%;min-height:44px;box-sizing:border-box;margin:.6rem 0 0;padding:.6rem .7rem;border:1px solid #c4d8f1;border-radius:8px;background:#edf5ff;color:#0752a5;text-align:left;font:600 .85rem/1.45 Arial,Helvetica,sans-serif;cursor:pointer;touch-action:manipulation}
+.site-header .supporter-choice:hover{background:#dcecff}
+.site-header .supporter-reset{border:0;border-top:1px solid #e1e9f3;border-radius:0;background:transparent;padding:.65rem 0 .1rem;color:#52647c;font-weight:400;font-size:.78rem;text-decoration:underline;text-underline-offset:.2em}
+.site-header .supporter-choice:focus-visible,.site-header .supporter-reset:focus-visible{outline:3px solid #0969da;outline-offset:2px}
+.site-header .supporter-status:not(:empty){display:block;margin-top:.5rem;color:#52647c;font-size:.78rem;line-height:1.45}
+#avantages{scroll-margin-top:120px}
