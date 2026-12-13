@@ -1,0 +1,33 @@
+/* Header and navigation from the main site, without changing game styles. */
+.site-header{color:#fff;background:#071f45}
+.header-inner{justify-content:space-between;align-items:center;gap:2rem;min-height:86px;display:flex}
+.brand{align-items:center;gap:.85rem;text-decoration:none;display:inline-flex}
+.brand small,.header-phone small{color:#b9cae2;font-size:.78rem;font-weight:400;display:block}
+.header-phone{align-items:center;gap:.65rem;font-weight:700;text-decoration:none;display:inline-flex}
+.header-phone svg{color:#5de1ea;width:20px}
+.main-nav{z-index:30;border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);background:#fffffff5;position:sticky;top:0}
+.nav-inner{justify-content:space-between;gap:1rem;min-height:64px}
+.nav-inner,.nav-links{align-items:center;display:flex}
+.nav-links{gap:1.7rem}
+.nav-links a{color:#33445e;font-size:.92rem;font-weight:700;text-decoration:none}
+.nav-cta{background:var(--blue);color:#fff;border-radius:.75rem;padding:.65rem 1rem;font-weight:700;text-decoration:none}
+.site-header,.main-nav{font-family:Arial,Helvetica,sans-serif;line-height:1.65;--ink:#10213d;--blue:#0969da;--line:#dce6f2}
+.site-header .shell,.main-nav .shell{width:min(1120px,100% - 2rem);margin-inline:auto}
+.brand-logo{display:block;width:126px;height:auto;flex:none;border-radius:12px;background:#fff}
+.site-header a{color:inherit}
+.main-nav .nav-links a:hover{color:var(--blue)}
+.main-nav a:focus-visible,.site-header a:focus-visible,.site-header summary:focus-visible{outline:3px solid #d87b08;outline-offset:3px}
+@media(max-width:850px){.header-phone small{display:none}}
+@media(max-width:560px){.site-header .shell,.main-nav .shell{width:min(100% - 1.25rem,1120px)}.brand small{display:none}.nav-links a{font-size:.84rem}}
+
+.site-header{position:relative;z-index:5}
+.site-header:has(.donor[open]){z-index:31}
+.workshop-brand{min-width:0}
+.workshop-brand small{display:block}
+.donor{font-size:.8125rem;position:relative}
+.donor summary{width:fit-content;margin-left:auto;color:white;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;padding:.15rem 0}
+.donor p{position:absolute;top:100%;left:0;width:21rem;box-sizing:border-box;background:white;color:#071f45;font-size:.9375rem;line-height:1.5;margin:.2rem 0 0;padding:.8rem 1rem;border-radius:.5rem;box-shadow:0 4px 18px #071f4533}
+@media(max-width:700px){.header-inner{position:relative;flex-wrap:wrap}.donor{position:static}.donor p{top:auto;left:0;width:min(21rem,100%)}}
+
+.site-header .donor{margin:0;border:0;padding:0}
+.site-header .donor summary{min-height:0}
