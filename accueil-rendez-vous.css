@@ -1,0 +1,56 @@
+/* Un seul repère illustré ; les autres photos s’affichent à la demande. */
+.home-deposit .home-places-primary {
+  display: block;
+  max-width: 25rem;
+  margin-bottom: 1.5rem;
+}
+.home-places-primary .home-place img { aspect-ratio: 2 / 1; }
+.home-meeting-alternatives { margin: 0 0 1.8rem; }
+.home-deposit .home-meeting-alternatives > p {
+  max-width: 47rem;
+  margin: 0 0 .45rem;
+  color: #e4eef6;
+  line-height: 1.6;
+}
+.home-place-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .1rem 1.7rem;
+  align-items: flex-start;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.home-place-names > li { min-width: 0; max-width: 100%; }
+.home-deposit .home-place-name > summary {
+  color: #d3ecff;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration-color: #87b6d9;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .24em;
+  min-height: 44px;
+}
+.home-place-name > summary::before { content: none; }
+.home-place-name > summary:hover,
+.home-place-name[open] > summary { color: white; text-decoration-thickness: 2px; }
+.home-alternative-photo { width: min(25rem, 100%); }
+.home-alternative-photo > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 36vh;
+  object-fit: contain;
+  border-radius: .45rem;
+  margin-bottom: .8rem;
+}
+.home-alternative-photo > p { font-size: .9rem; margin-bottom: .6rem; }
+.home-place-map { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 600px) {
+  .home-places-primary { width: 100%; }
+  .home-places-primary .home-place img { aspect-ratio: 4 / 3; }
+  .home-place-names { gap: .05rem 1.1rem; }
+  .home-place-names > li:has(details[open] > .home-note:not([popover])) { flex-basis: 100%; }
+  .home-place-name[open]:has(> .home-note:not([popover])) { width: 100%; }
+  .home-alternative-photo:not([popover]) { margin: .25rem 0 .65rem; }
+}
