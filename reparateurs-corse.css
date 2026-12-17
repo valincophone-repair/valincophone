@@ -1,0 +1,24 @@
+.directory{padding-bottom:12px}
+.directory-breadcrumb{font-size:.875rem;color:var(--muted);padding-top:26px}
+.directory-breadcrumb a{text-underline-offset:3px}
+.directory-intro{padding:26px 0 30px}
+.directory-intro .eyebrow{margin:0 0 12px}
+.directory-intro h1{font-size:clamp(2rem,5vw,3rem);line-height:1.12;letter-spacing:-.035em;margin:0 0 18px}
+.directory-intro>p:last-child{font-size:1.1rem;max-width:70ch;color:var(--muted);margin:0}
+.repairer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.repairer-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;box-shadow:0 6px 22px #14396107}
+.repairer-area{color:#245c99;font-size:.875rem;font-weight:650;margin:0 0 14px;min-height:2.6em}
+.repairer-card h2{font-size:1.55rem;line-height:1.2;letter-spacing:-.02em;margin:0 0 8px}
+.repairer-person{color:var(--muted);margin:0 0 14px;font-size:.95rem}
+.repairer-card>p:not(.repairer-area):not(.repairer-person){margin:0 0 16px}
+.repairer-card strong{font-weight:650}
+.repairer-links{margin-top:auto;padding-top:8px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.repairer-links .button{text-align:center;width:100%;gap:8px;line-height:1.35;font-size:.95rem}
+.repairer-phone{font-size:.95rem;text-underline-offset:4px;padding-block:6px}
+.directory-note{color:var(--muted);font-size:.9rem;margin:20px 0 32px}
+.directory-local{border-top:1px solid var(--line);padding-top:26px;display:flex;gap:24px;align-items:center;justify-content:space-between}
+.directory-local h2{font-size:1.2rem;margin:0 0 8px}
+.directory-local p{margin:0;color:var(--muted)}
+.directory-local .button{flex-shrink:0;text-align:center}
+.directory-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:650px){.repairer-grid{grid-template-columns:1fr}.repairer-card{padding:22px}.repairer-area{min-height:0}.directory-local{flex-direction:column;align-items:flex-start}.directory-intro{padding-top:24px}.directory-intro h1{font-size:2rem}}
