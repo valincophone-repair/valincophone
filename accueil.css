@@ -117,3 +117,15 @@ a.floating-card { position: static; justify-self: center; margin-top: .3rem; tex
 .home-meeting-contact > summary::before { content: none; }
 .home-contact-options { display: grid; gap: .55rem; margin: .8rem 0; }
 .home-contact-options > a { display: flex; align-items: center; min-height: 44px; padding: .5rem .75rem; background: #edf5fd; border: 1px solid #c2d3e4; border-radius: .55rem; font-weight: 650; }
+
+/* Lien vers les autres professionnels, au même emplacement dans le pied de page. */
+.site-footer .footer-professionals{
+  display:inline-flex;align-items:center;justify-content:center;gap:.65rem;
+  max-width:100%;min-height:48px;margin-top:1rem;padding:.85rem 1rem;
+  border:1px solid #fff;border-radius:.75rem;background:#fff;color:#071f45;
+  font-weight:750;line-height:1.35;text-decoration:none;
+  box-shadow:0 4px 14px #0000001f;
+}
+.site-footer .footer-professionals:hover{background:#e8f1fe;border-color:#e8f1fe;color:#071f45}
+.site-footer .footer-professionals:focus-visible{outline:3px solid #8ad9ff;outline-offset:4px}
+.site-footer .footer-professionals span[aria-hidden]{flex-shrink:0;font-size:1.2em}
