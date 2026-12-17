@@ -13,7 +13,7 @@ function start(id,scroll=true){const found=games.find(g=>g.id===id);if(!found){s
  $('source-list').innerHTML='<ol>'+C.sorted(game.phones).map(p=>`<li>${esc(p.name)} : <strong>${displayValue(p)}</strong><br><a href="${esc(p.source)}" target="_blank" rel="noopener noreferrer">Consulter la source</a></li>`).join('')+'</ol>';announce('');render();if(scroll)window.scrollTo({top:0,behavior:'instant'});}
 function showHub(){stopDrag();$('hub').hidden=false;$('play').hidden=true;window.scrollTo({top:0,behavior:'instant'});}
 function change(id){if(location.hash.slice(1)===id)start(id);else location.hash=id;}
-$('game-menu').innerHTML=games.map((g,i)=>`<button class="game-choice" data-game="${g.id}"><span class="tag ${g.kind==='weight'?'weight':''}">${g.kind==='year'?'Dates de sortie':'Poids des téléphones'}</span><strong>${esc(g.title)}</strong><small>6 modèles · Manche ${i+1}</small><span class="launch">Jouer</span></button>`).join('');
+$('game-menu').innerHTML=games.map((g,i)=>`<button class="game-choice" data-game="${g.id}"><span class="tag ${g.kind==='weight'?'weight':''}">${g.kind==='year'?'Dates de sortie':'Poids des téléphones'}</span><small>6 modèles · Manche ${i+1}</small><span class="launch">Jouer</span></button>`).join('');
 $('game-menu').addEventListener('click',e=>{const b=e.target.closest('[data-game]');if(b)change(b.dataset.game);});
 $('back').onclick=()=>{location.hash='';showHub();};window.addEventListener('hashchange',()=>start(location.hash.slice(1)));
 function movePhone(name,to){const from=order.findIndex(p=>p.name===name);if(from<0||to<0||to>=order.length||from===to)return;order=C.move(order,from,to);render();}
