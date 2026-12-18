@@ -1,0 +1,15 @@
+/* Décoration fixe ; seule la croix intercepte les clics. */
+.vp-christmas-tree{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));width:148px;z-index:50;pointer-events:none;isolation:isolate;line-height:1}
+.vp-christmas-tree__art{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 5px 8px #082a4933)}
+.vp-christmas-tree__close{position:absolute;top:0;right:-2px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:#133857;cursor:pointer;pointer-events:auto;font:22px/1 system-ui,sans-serif;box-shadow:none}
+.vp-christmas-tree__close::before{content:"";position:absolute;inset:8px;background:#ffffffed;border:1px solid #cfdeec;border-radius:50%;box-shadow:0 2px 6px #082a491a;z-index:-1}
+.vp-christmas-tree__close:hover::before{background:#e8f1fe;border-color:#789aba}
+.vp-christmas-tree__close:focus-visible{outline:2px solid #0877cf;outline-offset:2px}
+.vp-christmas-tree__light{animation:vp-tree-glow 4.8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.vp-christmas-tree__light:nth-child(3n+1){animation-delay:-1.6s}
+.vp-christmas-tree__light:nth-child(3n+2){animation-delay:-3.2s}
+@keyframes vp-tree-glow{from{opacity:.55}to{opacity:1}}
+@media(max-width:600px){.vp-christmas-tree{width:90px;right:max(10px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom))}.vp-christmas-tree__close{top:-12px;right:-6px}}
+@media(max-height:500px){.vp-christmas-tree{width:78px}}
+@media(prefers-reduced-motion:reduce){.vp-christmas-tree__light{animation:none;opacity:1}}
+@media print{.vp-christmas-tree{display:none!important}}
