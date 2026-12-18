@@ -13,3 +13,28 @@
 @media(max-height:500px){.vp-christmas-tree{width:78px}}
 @media(prefers-reduced-motion:reduce){.vp-christmas-tree__light{animation:none;opacity:1}}
 @media print{.vp-christmas-tree{display:none!important}}
+
+/* A small forest that becomes narrower as visitors close individual trees. */
+.vp-christmas-forest{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));display:flex;align-items:flex-end;z-index:50;pointer-events:none;isolation:isolate}
+.vp-christmas-forest .vp-christmas-tree{position:relative;right:auto;bottom:auto;flex:none;width:var(--tree-width);z-index:1}
+.vp-christmas-forest .vp-christmas-tree+.vp-christmas-tree{margin-left:-28px}
+.vp-christmas-forest .vp-christmas-tree:focus-within{z-index:2}
+.vp-christmas-tree--1{--tree-width:96px}
+.vp-christmas-tree--2{--tree-width:124px}
+.vp-christmas-tree--3{--tree-width:106px}
+.vp-christmas-tree--4{--tree-width:148px}
+.vp-christmas-tree--1 .vp-christmas-tree__art{filter:drop-shadow(0 5px 8px #082a4933) brightness(1.09)}
+.vp-christmas-tree--2 .vp-christmas-tree__art{filter:drop-shadow(0 5px 8px #082a4933) brightness(.93)}
+.vp-christmas-tree--3 .vp-christmas-tree__art{filter:drop-shadow(0 5px 8px #082a4933) brightness(1.04)}
+.grid-only .vp-christmas-forest{display:none}
+@media(max-width:600px){
+ .vp-christmas-forest{right:max(10px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom))}
+ .vp-christmas-forest .vp-christmas-tree+.vp-christmas-tree{margin-left:-14px}
+ .vp-christmas-tree--1{--tree-width:60px}.vp-christmas-tree--2{--tree-width:76px}.vp-christmas-tree--3{--tree-width:66px}.vp-christmas-tree--4{--tree-width:90px}
+ .vp-christmas-forest .vp-christmas-tree__close{top:-12px;right:-4px}
+}
+@media(max-height:500px){
+ .vp-christmas-tree--1{--tree-width:58px}.vp-christmas-tree--2{--tree-width:68px}.vp-christmas-tree--3{--tree-width:62px}.vp-christmas-tree--4{--tree-width:78px}
+ .vp-christmas-forest .vp-christmas-tree+.vp-christmas-tree{margin-left:-12px}
+}
+@media print{.vp-christmas-forest{display:none!important}}
